@@ -21,3 +21,8 @@ instead of relying on the array index as an indicator.
 ## Stack
 - Solidity ^0.8.28
 - Remix IDE
+
+## Deployed Contract
+Network: Monad Testnet  
+Address: 0xe9d07ABc69a5Bd7fa97EA574385551F06D9F73F2  
+Explorer: https://testnet.monadexplorer.com/address/0xe9d07ABc69a5Bd7fa97EA574385551F06D9F73F2
